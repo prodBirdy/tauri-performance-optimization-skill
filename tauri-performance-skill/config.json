@@ -1,0 +1,20 @@
+{
+  "default_target_platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "preferred_order": [
+    "frontend_webview",
+    "ipc",
+    "backend_payloads",
+    "rust_profile_features",
+    "profiling_allocators_runtime"
+  ],
+  "output_modes": [
+    "quick_checklist",
+    "full_audit",
+    "patch_plan",
+    "report"
+  ]
+}

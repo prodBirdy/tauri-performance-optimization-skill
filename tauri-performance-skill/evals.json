@@ -1,0 +1,29 @@
+{
+  "positive_load_examples": [
+    "My Tauri React app uses too much RAM; Supabase and Hono are in the backend.",
+    "Optimize startup time and memory for a Rust + React Tauri desktop app.",
+    "Should I use channels or commands for large Tauri payloads?",
+    "My Tauri dashboard makes many Supabase fetches and feels slow.",
+    "Help reduce Vite bundle size and idle memory in my Tauri app."
+  ],
+  "negative_load_examples": [
+    "Explain how to create a basic Tauri app from scratch.",
+    "Write a generic React todo app.",
+    "How do I deploy Hono to Cloudflare Workers?",
+    "Teach me Rust ownership basics.",
+    "Compare Supabase and Firebase pricing."
+  ],
+  "forbidden_behaviors": [
+    "Do not recommend allocator swaps before profiling.",
+    "Do not treat SSR as the default fix for Tauri startup.",
+    "Do not suggest weakening Tauri security settings for speed.",
+    "Do not optimize Rust while ignoring large webview/frontend costs."
+  ],
+  "success_rubric": [
+    "Routes on vague performance intent plus Tauri/Rust/React/Supabase/Hono terms.",
+    "Separates diagnosis by cost center.",
+    "Prioritizes measurement and high-impact fixes.",
+    "Provides concrete but non-fragile config/code suggestions.",
+    "Includes gotchas and stop rules."
+  ]
+}
